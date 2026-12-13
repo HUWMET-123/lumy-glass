@@ -231,13 +231,21 @@ for pkg in PACKAGES:
     name = pkg.replace(".", "_").lower()
     make_icon(DRAW / f"{name}.png", glyph_for(pkg))
 
+CANDIDATES = [
+    "MainActivity", "SplashActivity", "LauncherActivity", "HomeActivity",
+    "ui.MainActivity", "activity.MainActivity", "app.MainActivity",
+    "ui.activity.MainActivity", "WelcomeActivity", "StartActivity",
+    "DefaultActivity", "EntryActivity"
+]
+
 def appfilter_xml():
     lines = ['<?xml version="1.0" encoding="utf-8"?>', '<resources>']
     for pkg in PACKAGES:
         name = pkg.replace(".", "_").lower()
-        lines.append(
-            f'    <item component="ComponentInfo{{{pkg}/{pkg}.MainActivity}}" drawable="{name}" />'
-        )
+        for act in CANDIDATES:
+            lines.append(
+                f'    <item component="ComponentInfo{{{pkg}/{pkg}.{act}}}" drawable="{name}" />'
+            )
     lines.append('</resources>')
     return "\n".join(lines) + "\n"
 

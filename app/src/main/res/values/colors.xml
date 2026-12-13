@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="glass_dark">#FF080E18</color>
+    <color name="glass_light">#55FFFFFF</color>
+    <color name="glass_border">#CCFFFFFF</color>
+    <color name="chrome_blue">#FFBFE8FF</color>
+</resources>

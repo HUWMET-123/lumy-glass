@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lumy Glass</string>
+    <string name="lumy_title">LUMY SOLAR</string>
+    <string name="lumy_first">First Light 05:42</string>
+    <string name="lumy_golden">Golden Hour 06:10</string>
+    <string name="lumy_sunrise">Sunrise 06:32</string>
+    <string name="cal_default_day">MONDAY</string>
+    <string name="cal_default_month">DECEMBER</string>
+    <string name="cal_default_date">13</string>
+    <string name="search_hint">Search</string>
+    <string name="apply_wallpaper">4K Liquid Chrome Wallpaper लगाएँ</string>
+    <string name="open_home">Stock Home Screen खोलें</string>
+    <string name="icon_hint">Home Screen → Pinch → Icons → Custom → Lumy Glass</string>
+</resources>
